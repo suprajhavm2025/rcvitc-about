@@ -1,0 +1,29 @@
+.hero { position: relative; margin-top: -68px; padding-block: calc(68px + clamp(2.5rem, 4vw, 3.5rem)) var(--section); }
+.hero::before { content: ""; position: absolute; inset: 0; background: var(--dots); opacity: 0.4; mask-image: radial-gradient(circle 330px at 78% 50%, #000, transparent), radial-gradient(circle 200px at 38% 0, #000, transparent), radial-gradient(circle 170px at 0 88%, #000, transparent); pointer-events: none; }
+.hero > * { position: relative; }
+.split { display: grid; gap: 40px; align-items: center; }
+.split h1, .split h2 { margin-bottom: 28px; }
+.split img { width: 100%; }
+.hero img { aspect-ratio: 16 / 9; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.aimsTitle { margin: 40px 0 16px; }
+.aims { display: grid; gap: 12px; max-width: 34em; }
+.aims li { position: relative; padding-left: 24px; }
+.aims li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 8px; height: 8px; background: var(--blue); }
+
+.people { display: grid; gap: 32px; margin-top: 40px; }
+.portrait { width: min(254px, 70vw); border-radius: 28px; }
+.people h3 { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.9rem); margin-bottom: 20px; }
+.role { margin-bottom: 8px; color: var(--muted); }
+.team { padding-top: 32px; border-top: 1px solid var(--line); }
+.team > p:not(.role) { margin-bottom: 24px; }
+
+.info { display: grid; gap: 56px; }
+.info p { max-width: 32em; margin-block: 24px; }
+
+@media (min-width: 640px) { .people { grid-template-columns: 254px 1fr; } .team { grid-column: 1 / -1; } }
+@media (min-width: 900px) { .split { grid-template-columns: 1fr 1fr; gap: clamp(48px, 5vw, 72px); } .info { grid-template-columns: 1fr 1fr; gap: 72px; } }
+@media (min-width: 1100px) {
+  .people { grid-template-columns: 254px 1fr 1fr; gap: 56px; }
+  .team { grid-column: auto; padding: 0 0 0 56px; border-top: 0; border-left: 1px solid var(--line); }
+}

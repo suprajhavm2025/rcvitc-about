@@ -1,0 +1,44 @@
+[
+  {
+    "id": "projects",
+    "name": "Projects",
+    "summary": "Designs, builds and tests the robots.",
+    "tasks": ["Build robots and drones in a team", "Get machines ready for competitions", "Work on problems from industry and research"],
+    "matrix": ["...##...", ".######.", ".#.##.#.", ".######.", "...##...", "########", "#.####.#", "..#..#.."]
+  },
+  {
+    "id": "web-dev",
+    "name": "Web Dev",
+    "summary": "Builds and runs rcvitc.in.",
+    "tasks": ["Design and code new pages", "Keep events and team details current", "Work on both front end and back end"],
+    "matrix": ["#.......", "##......", ".##.....", "..##....", ".##.....", "##......", "#..#####", "........"]
+  },
+  {
+    "id": "teaching",
+    "name": "Teaching",
+    "summary": "Runs RevUp and the other workshops.",
+    "tasks": ["Teach programming, electronics and mechanics", "Plan sessions and prepare kits", "Mentor people building their first robot"],
+    "matrix": ["..####..", ".#....#.", ".#.##.#.", ".#.##.#.", "..####..", "..####..", "..####..", "...##..."]
+  },
+  {
+    "id": "design",
+    "name": "Design",
+    "summary": "Decides how the club looks.",
+    "tasks": ["Make posters and social media graphics", "Look after the club’s visual identity", "Shoot and edit photos and video"],
+    "matrix": [".....##.", "....####", "...####.", "..####..", ".####...", "#.##....", "##......", "###....."]
+  },
+  {
+    "id": "operations",
+    "name": "Operations & Outreach",
+    "summary": "Makes events happen.",
+    "tasks": ["Book venues and plan schedules", "Handle equipment and logistics", "Bring in partners and sponsors"],
+    "matrix": [".#....#.", "########", "########", "#......#", "#....#.#", "#.#.#..#", "#..#...#", "########"]
+  },
+  {
+    "id": "social",
+    "name": "Social Media & Marketing",
+    "summary": "Tells people what we’re up to.",
+    "tasks": ["Run the club’s Instagram and LinkedIn", "Plan campaigns for each event", "Spread the word across campus"],
+    "matrix": [".....#..", "...###.#", "######..", "######.#", "######..", "...###.#", ".#...#..", ".#......"]
+  }
+]

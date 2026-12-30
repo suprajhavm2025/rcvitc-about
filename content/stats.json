@@ -1,0 +1,34 @@
+{
+  "stats": [
+    { "id": "members", "label": "Members", "value": 175, "suffix": "+" },
+    { "id": "projects", "label": "Projects completed", "value": 75, "suffix": "+" },
+    { "id": "events", "label": "Events run", "value": 40, "suffix": "+" },
+    { "id": "in-progress", "label": "Projects in progress", "value": 15, "suffix": "+" }
+  ],
+  "highlights": [
+    {
+      "id": "robotica",
+      "figure": "5,000+",
+      "text": "participants at Robotica 2026, a national event run with Otomatiks, MMI and PixelBotix",
+      "href": "/events/robotica-2026"
+    },
+    {
+      "id": "technovit",
+      "figure": "5",
+      "text": "robot competitions run at TechnoVIT ’26, from line follower to robo sumo",
+      "href": "/events/line-follower"
+    },
+    {
+      "id": "riact",
+      "figure": "105",
+      "text": "participants at RIACT 2026, an international robotics conference",
+      "href": "/events/riact-2026"
+    },
+    {
+      "id": "drives",
+      "figure": "3",
+      "text": "internship drives with PixelBotix, Intrino and Jet Aerospace in November 2025",
+      "href": "/events/pixelbotix-project-expo"
+    }
+  ]
+}

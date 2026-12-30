@@ -1,0 +1,17 @@
+.bot { display: block; width: 100%; height: 100%; overflow: visible; }
+.beam { fill: var(--blue); opacity: 0.13; }
+.tyre { fill: #050505; stroke: #7d8387; stroke-width: 1.5; }
+.tread { stroke: #7d8387; stroke-width: 10; stroke-dasharray: 2 4; stroke-dashoffset: var(--roll, 0); }
+.axle { stroke: #8c9297; stroke-width: 5; }
+.plate { fill: #1d2022; stroke: #e6e8ea; stroke-width: 2; }
+.sensorBar { fill: #26343e; stroke: var(--blue); stroke-width: 1; }
+.led { fill: #0d0d0d; }
+.led[data-on="true"] { fill: #fff; }
+.eyes rect { fill: var(--blue-deep); }
+.eyes circle { fill: #0d0d0d; stroke: #e6e8ea; stroke-width: 3; }
+.board { fill: var(--blue); }
+.pins { stroke: #0d0d0d; stroke-width: 3; stroke-dasharray: 2 1.4; }
+.chip { fill: #0d0d0d; }
+.wire { fill: none; stroke: #cdd1d4; stroke-width: 1.6; }
+.battery { fill: #0d0d0d; stroke: #cdd1d4; stroke-width: 1.5; }
+.charge { stroke: var(--blue); stroke-width: 3; }

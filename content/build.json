@@ -1,0 +1,8 @@
+[
+  { "id": "chassis", "title": "Start with the chassis", "body": "Two drilled plates on standoffs. Everything else bolts onto this." },
+  { "id": "drive", "title": "Give it wheels", "body": "Four geared motors, one per wheel. To turn, it spins one side faster than the other." },
+  { "id": "brain", "title": "Add a brain", "body": "A microcontroller board reads the sensors and runs the motors. At RevUp, you start with an Arduino." },
+  { "id": "power", "title": "Then power", "body": "Two rechargeable cells, because motors need far more current than a USB cable gives." },
+  { "id": "senses", "title": "Let it sense", "body": "Two ultrasonic eyes measure distance. The bar in front looks down and finds the line." },
+  { "id": "code", "title": "Switch it on", "body": "The parts are nothing without code. Tap it to see it jump, then keep scrolling to put it to work." }
+]

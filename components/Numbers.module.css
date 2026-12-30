@@ -1,0 +1,13 @@
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 20px; margin-block: 40px clamp(3rem, 6vw, 4.5rem); }
+.stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; }
+.stats dt { color: var(--muted); line-height: 1.35; }
+.highlights { border-top: 1px solid var(--line); }
+.highlights li { border-bottom: 1px solid var(--line); }
+.highlights a, .highlights p { display: grid; gap: 4px; align-items: baseline; padding-block: 20px; text-decoration: none; transition: color 0.2s, padding 0.3s var(--ease); }
+.highlights strong { color: var(--heading); font-size: clamp(1.25rem, 1rem + 1.2vw, 1.9rem); font-stretch: 125%; line-height: 1.2; transition: color 0.2s; }
+.highlights span { max-width: 34em; }
+.highlights a:hover { padding-left: 12px; }
+.highlights a:hover strong { color: var(--blue); }
+
+@media (min-width: 1000px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 640px) { .highlights a, .highlights p { grid-template-columns: 14rem 1fr; gap: 16px; } }

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "make-a-thon",
+    "year": "Early days",
+    "date": "Before 2023",
+    "title": "A make-a-thon on 3D printing",
+    "body": "The earliest event in our records: a hands-on workshop on 3D printing in robotics, run with SEDAXIS Advanced Materials.",
+    "href": "/events/make-a-thon-3d-printing"
+  },
+  {
+    "id": "revup-2023",
+    "year": "2023",
+    "date": "August 2023",
+    "title": "RevUp starts from zero",
+    "body": "Arduino Level 0 takes beginners through three projects in two days. Level 1 follows in September, and RevUp has run every year since.",
+    "href": "/events/arduino-level-0",
+    "image": {
+      "src": "https://ik.imagekit.io/rcvitc/rcweb/home/photos/workshop-wiring.webp",
+      "alt": "Wiring a circuit on a breadboard at a RevUp session",
+      "width": 640,
+      "height": 427
+    }
+  },
+  {
+    "id": "pitch-a-thon",
+    "year": "2024",
+    "date": "October 2024",
+    "title": "Teams come from across India",
+    "body": "Pitch-a-thon, a 24-hour business planning competition with V-NEST and ProdInno, brings in teams from colleges around the country.",
+    "href": "/events/pitch-a-thon"
+  },
+  {
+    "id": "workshops-2024",
+    "year": "2024",
+    "date": "Late 2024",
+    "title": "Workshops go beyond Arduino",
+    "body": "Drones, RC cars, line followers and maze solvers, web development and game development all join the calendar.",
+    "href": "/events",
+    "image": {
+      "src": "https://ik.imagekit.io/rcvitc/rcweb/home/photos/project-drones.webp",
+      "alt": "Drone frames, controllers and parts laid out on a bench",
+      "width": 640,
+      "height": 427
+    }
+  },
+  {
+    "id": "robotica-25",
+    "year": "2025",
+    "date": "February 2025",
+    "title": "ROBOTICA’25 comes to campus",
+    "body": "Otomatiks’ national inter-school robotics competition is held at VIT Chennai over two days.",
+    "href": "/events/robotica-25",
+    "image": {
+      "src": "https://ik.imagekit.io/Rifan/robotics-club/gallery/3.jpg",
+      "alt": "Organisers and volunteers on stage at ROBOTICA-25",
+      "width": 900,
+      "height": 600
+    }
+  },
+  {
+    "id": "codevolt-25",
+    "year": "2025",
+    "date": "March 2025",
+    "title": "36 hours of CodeVolt",
+    "body": "Raptee HV’s tech hackathon, with Zoho as strategic partner.",
+    "href": "/events/codevolt-25"
+  },
+  {
+    "id": "expo-2025",
+    "year": "2025",
+    "date": "November 2025",
+    "title": "Projects turn into internships",
+    "body": "Members show their hardware to PixelBotix, Intrino and Jet Aerospace in three internship drives.",
+    "href": "/events/pixelbotix-project-expo"
+  },
+  {
+    "id": "robotica-26",
+    "year": "2026",
+    "date": "January 2026",
+    "title": "Robotica 2026, for 5,000+ people",
+    "body": "Our flagship collaboration of the year, with Otomatiks, MMI and PixelBotix: working models, robo race, robo sumo and drone racing.",
+    "href": "/events/robotica-2026",
+    "image": {
+      "src": "https://ik.imagekit.io/rcvitc/rcweb/events/robotica-26.webp",
+      "alt": "An Arduino robot with a display and ultrasonic sensor on a table at Robotica 2026",
+      "width": 900,
+      "height": 600
+    }
+  },
+  {
+    "id": "riact-26",
+    "year": "2026",
+    "date": "February 2026",
+    "title": "An international conference",
+    "body": "RIACT 2026, the fifth conference on robotics, intelligent automation and control technologies, with a Robo Expo of student projects.",
+    "href": "/events/riact-2026",
+    "image": {
+      "src": "https://ik.imagekit.io/Rifan/robotics-club/gallery/1.jpg",
+      "alt": "Group photo in the auditorium at the RIACT 2026 conference",
+      "width": 900,
+      "height": 405
+    }
+  },
+  {
+    "id": "technovit-26",
+    "year": "2026",
+    "date": "September 2026",
+    "title": "Five robot contests at TechnoVIT",
+    "body": "Line follower, obstacle race, robo race, robo soccer and robo sumo, all run by the club.",
+    "href": "/events/line-follower",
+    "image": {
+      "src": "https://ik.imagekit.io/rcvitc/rcweb/home/photos/race-platform.webp",
+      "alt": "A four-wheeled robot climbing a ramp on the race track",
+      "width": 640,
+      "height": 427
+    }
+  }
+]

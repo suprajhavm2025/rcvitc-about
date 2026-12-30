@@ -1,0 +1,37 @@
+/* Without motion, scripting or WebGL, this is a plain numbered list. */
+.section { padding-block: var(--section); }
+.canvas, .bars, .hint { display: none; }
+.steps { display: grid; gap: 28px; margin-top: 32px; max-width: 34em; }
+.steps h3 { margin-bottom: 8px; font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem); }
+.foot { margin-top: 32px; }
+
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .section:not([data-static="true"]) {
+    height: 620vh;
+    padding: 0;
+
+    .screen { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+    .canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+    .canvas:active { cursor: grabbing; }
+    .copy { position: relative; display: flex; flex-direction: column; height: 100%; padding-block: 92px 28px; pointer-events: none; transition: opacity 0.35s; }
+    .copy a { pointer-events: auto; }
+    .copy[data-handover="true"] { opacity: 0; visibility: hidden; transition: opacity 0.35s, visibility 0s 0.35s; }
+    .steps { gap: 0; margin-top: auto; max-width: 23em; }
+    .steps li { grid-area: 1 / 1; align-self: end; transition: opacity 0.4s, transform 0.5s var(--ease); }
+    .steps li[data-state="past"] { opacity: 0; transform: translateY(-28px); }
+    .steps li[data-state="next"] { opacity: 0; transform: translateY(28px); }
+    .foot { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px 24px; margin-top: 20px; }
+    .bars { grid-column: 1 / -1; display: grid; grid-auto-flow: column; gap: 6px; max-width: 23em; }
+    .bars span { height: 4px; border-radius: 2px; background: var(--line); transition: background 0.3s; }
+    .bars span[data-on="true"] { background: var(--blue); }
+    .hint { display: block; color: var(--muted); font-size: 1rem; line-height: 1.4; }
+  }
+}
+@media (min-width: 900px) and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .section:not([data-static="true"]) {
+    .copy { padding-block: 120px 48px; }
+    .steps { margin-block: auto 0; }
+    .foot { display: flex; flex-wrap: wrap; margin-top: 32px; }
+    .bars { flex: 0 0 100%; }
+  }
+}

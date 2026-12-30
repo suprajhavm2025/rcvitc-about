@@ -1,0 +1,7 @@
+.matrix { width: 96px; height: 96px; }
+.matrix circle { fill: #26292b; }
+.matrix circle[data-on="true"] { fill: var(--blue); }
+@media (hover: hover) {
+  :is(a, button):hover .matrix circle { animation: sweep 0.5s both; }
+}
+@keyframes sweep { 40% { fill: #fff; } }

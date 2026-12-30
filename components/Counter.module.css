@@ -1,0 +1,6 @@
+.counter { display: block; color: var(--heading); font-size: clamp(2.6rem, 1.5rem + 4vw, 5rem); font-stretch: 125%; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.digits { display: flex; }
+.window { height: 1.1em; overflow: hidden; }
+.reel { display: grid; transform: translateY(calc(var(--digit) * -1.1em)); }
+.counter[data-state="rolling"] .reel { transition: transform calc(1.1s + var(--i) * 0.25s) cubic-bezier(0.2, 0.8, 0.2, 1); }
+.reel > span { height: 1.1em; }
