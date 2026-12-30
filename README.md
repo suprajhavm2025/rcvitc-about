@@ -1,9 +1,9 @@
-# Robotics Club, VIT Chennai: About page (version 2)
+# Robotics Club, VIT Chennai: About page 
 
 A rebuild of [rcvitc.in/about](https://rcvitc.in/about) in Next.js, in the site's own colours, type and style.
 
-**Live:** add your link here
-**Built by:** add your name here
+**Live:** https://rcvitc-about-tawny.vercel.app/about
+**Built by:** V M Suprajha 
 
 ## The idea
 
